@@ -431,6 +431,10 @@
     "country": "US",
     "region": "US-DC"
   },
+  "DED": {
+    "country": "IN",
+    "region": "IN-UT"
+  },
   "DEL": {
     "country": "IN",
     "region": "IN-DL"
